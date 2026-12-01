@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIENDA GAMER</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <div class="encabezado">
+        <h1>TIENDA GAMER</h1>
+        <h2>Los Mejores Precios</h2>
+    </div>
+	
+	<div class="menu">
+		<ul>
+			<li><a href="#"> Inicio </a></li>
+			<li><a href="TIENDA DE JUGUETES.html"> Ventas </a></li>
+			<li><a href="GALERIA GAMER.html"> Galería </a></li>
+			 <li><a href="SITIOS DE RELOJES.html"> Sitios de Relojes </a></li> 
+		</ul>
+	</div>
+
+	<div class="contenedor-flex">
+        <div class="producto-cuadro">
+            <img src="TECLADO.jpg" alt="TECLADO">
+            <h3>Teclado Mecánico</h3>
+            <p>Precio:80.000</p>
+            <button onclick="agregar('TECLADO',80.000)">
+			Comprar
+			</button>
+        </div>
+
+        <div class="producto-cuadro">
+            <img src="AUDIFONOS.jpg " alt="Audífonos Gamer">
+            <h3>Audífonos Gamer 7.1</h3>
+           <p>Precio:220.000</p>
+            <button onclick="agregar('Audifonos Gamer',220.000)">
+                     Comprar
+			</button>
+        </div>
+    </div>
+
+    <div class="carrito">
+      <h2> Carrito de Compras</h2>
+        <ul id="lista-carrito"></ul>
+        <h3>Total a Pagar: $<span id="total-pagar">0</span></h3>
+        
+		<button class="btn-vaciar" onclick="vaciarCarrito()">
+			Vaciar carrito
+		</button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

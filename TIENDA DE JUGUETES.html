@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIENDA GAMER</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="encabezado">
+        <h1>TIENDA GAMER</h1>
+        <h2>Los Mejores Precios</h2>
+    </div>
+
+    <div class="menu">
+        <ul>
+            <li><a href="#">Tienda De Juguetes</a></li>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="GALERIA GAMER.html">Galería</a></li>
+            <li><a href="SITIOS DE RELOJES.html">Sitios de Relojes</a></li>
+        </ul>
+    </div>
+
+    <div class="contenedor-flex">
+
+        <div class="producto-cuadro">
+            <img src="https://images.unsplash.com/photo-1535378620166-273708d44e4c?w=500"
+                 alt="Robot de juguete" width="200" height="200">
+
+            <h3>Robot De Juguete</h3>
+            <p class="precio">$600.000</p>
+
+            <button class="btn-comprar"
+                onclick="agregar('Robot De Juguete', 600000)">
+                Comprar
+            </button>
+        </div>
+
+        <div class="producto-cuadro">
+            <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=500&q=80" 
+                 alt="Moto de juguete" width="200" height="200">
+
+            <h3>Moto de Juguete</h3>
+            <p class="precio">$600.000</p>
+
+            <button class="btn-comprar"
+                onclick="agregar('Moto de Juguete', 600000)">
+                Comprar
+            </button>
+        </div>
+
+        <div class="producto-cuadro">
+            <img src="https://images.unsplash.com/photo-1531259683007-016a7b628fc3?auto=format&fit=crop&w=500&q=80" 
+                 alt="Máscara de Batman" width="200" height="200" 
+
+            <h3>Máscara de Batman</h3>
+            <p class="precio">$600.000</p>
+
+            <button class="btn-comprar"
+                onclick="agregar('Mascara de Batman', 600000)">
+                Comprar
+            </button>
+        </div>
+
+        <div class="producto-cuadro">
+            <img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?w=500"
+                 alt="Balón de baloncesto" width="200" height="200">
+
+            <h3>Balón de Baloncesto</h3>
+            <p class="precio">$600.000</p>
+
+            <button class="btn-comprar"
+                onclick="agregar('Balon De Baloncesto', 600000)">
+                Comprar
+            </button>
+        </div>
+
+    </div>
+
+    <div class="carrito">
+
+        <h2>Carrito de Compras</h2>
+
+        <ul id="lista-carrito"></ul>
+
+        <h3>
+            Total a Pagar: $<span id="total-pagar">0</span>
+        </h3>
+
+        <button class="btn-vaciar" onclick="vaciarCarrito()">
+            Vaciar Carrito
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
